@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
 
 env:
-  AZURE_WEBAPP_NAME: "something-something-darkside"
+  AZURE_WEBAPP_NAME: "app-fedid-w5pvhfaeggksi"
 
 jobs:
   deploy:
